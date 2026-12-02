@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Space Retro Arcade</title>
+<link rel="stylesheet" href="stylle.css">
+</head>
+<body>
+<div class="arcade-cabinet">
+<div class="hud">
+<div>PONTOS: <span id="score">0000</span></div>
+<div>FASE: <span id="level">1</span></div>
+<div>VIDAS: <span id="lives">♥♥♥</span></div>
+</div>
+
+<canvas id="gameCanvas" width="600" height="450"></canvas>
+
+<div class="controls-info">
+[ ← / → ] MOVER &nbsp;&nbsp;|&nbsp;&nbsp; [ ESPAÇO ] ATIRAR
+</div>
+
+<!-- Tela Inicial / Game Over -->
+<div id="overlay">
+<h1 id="overlay-title">SPACE RETRO</h1>
+<p id="overlay-sub">PRESSIONE START PARA JOGAR</p>
+<button id="start-btn" onclick="startGame()">START</button>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
